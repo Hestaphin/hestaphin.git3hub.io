@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COPKU | Chamber Orchestra of Peking Unnamed</title>
+  <meta name="description" content="COPKU is a chamber orchestra community presenting concerts, learning programmes, member services, and musical storytelling." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <p>COPKU Chamber Orchestra of Peking Unnamed</p>
+      <div>
+        <a href="/login/" class="login-link">Login</a>
+        <a href="/#donate">Donate</a>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="/" class="brand" aria-label="COPKU homepage">
+        <img src="PUCO-LOGO.png" alt="COPKU logo" />
+        <div class="brand-text">
+          <span class="brand-name">COPKU</span>
+          <span class="brand-tag">Chamber Orchestra of Peking Unnamed</span>
+        </div>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <nav class="main-nav">
+        <a href="#hero" class="active">Home</a>
+        <a href="#events">Events</a>
+        <a href="#learn">Learn</a>
+        <a href="#about">About</a>
+        <a href="#join">Join</a>
+        <a href="#contact">Contact</a>
+        <a href="/shop/">Shop</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">COPKU</p>
+          <h1>Music, community, and thoughtful participation.</h1>
+          <p class="hero-text">COPKU builds chamber-orchestra experiences around rehearsal, performance, learning, and member support. The site layout remains familiar, while the new login and membership paths now connect to real Supabase-based accounts.</p>
+          <div class="hero-actions">
+            <a href="/events/" class="btn btn-primary">See events</a>
+            <a href="/opportunities/" class="btn btn-secondary">Join the orchestra</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>Internal</strong><span>Secure login, announcements, and chat</span></div>
+            <div><strong>Membership</strong><span>Benefits, services, discounts, and merchandise</span></div>
+            <div><strong>Join</strong><span>Two clear routes for musicians and supporters</span></div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-inner">
+            <span class="card-label">Current website structure</span>
+            <h3>What is new</h3>
+            <ul>
+              <li><i class="fa-solid fa-check"></i> Internal account portal with password changes and controlled messaging</li>
+              <li><i class="fa-solid fa-check"></i> Membership purchase flow that only creates accounts after payment succeeds</li>
+              <li><i class="fa-solid fa-check"></i> A clearer “Join” split between orchestra participation and paid membership</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="events"><div class="container"><div class="section-heading"><p class="eyebrow">Events</p><h2>Concerts, salons, and rehearsals.</h2></div></div></section>
+    <section class="section" id="learn"><div class="container"><div class="section-heading"><p class="eyebrow">Learn</p><h2>Learning and participation around music.</h2></div></div></section>
+    <section class="section" id="about"><div class="container"><div class="section-heading"><p class="eyebrow">About</p><h2>A chamber orchestra platform built around people, not only performances.</h2></div></div></section>
+
+    <section class="section donate" id="join">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow light">Join</p>
+          <h2>Two ways to become part of COPKU.</h2>
+          <p>For the homepage, the old opportunity area is now a join area with two clear directions. One route is for musicians who want to join the orchestra. The other is for people who want membership services such as ticket discounts, room access, magazines, and commemorative items.</p>
+        </div>
+        <div class="cards-2 split-join-grid">
+          <article class="detail-card light-card">
+            <span class="tag">Join the orchestra</span>
+            <h3>For musicians and orchestra participants</h3>
+            <p>Auditions, artistic projects, rehearsals, volunteering, and internal collaboration.</p>
+            <a href="/opportunities/" class="btn btn-light">Detail</a>
+          </article>
+          <article class="detail-card light-card">
+            <span class="tag">Membership</span>
+            <h3>For services and supporter benefits</h3>
+            <p>Practice-room access, ticket discounts, periodic magazine delivery, souvenirs, and commemorative items.</p>
+            <a href="/membership/" class="btn btn-light">Detail</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section donate" id="donate"><div class="container donate-panel"><div class="donate-copy"><p class="eyebrow light">Donate</p><h2>Support Chamber Orchestra of Peking Unnamed.</h2><p>Your donation helps us sustain rehearsals, concerts, educational activities, and shared musical resources for the COPKU community.</p><p class="donate-note">You asked to keep the original donate section, so it is back on the homepage.</p></div><div class="donate-box"><h3>Ways your donation helps</h3><ul class="detail-list"><li><i class="fa-solid fa-music"></i><span>Concert production, rehearsal costs, and venue support</span></li><li><i class="fa-solid fa-book-open"></i><span>Learning programmes, publications, and member materials</span></li><li><i class="fa-solid fa-heart"></i><span>Community projects, outreach, and shared artistic services</span></li></ul><a href="mailto:admin@pkuco.org?subject=COPKU%20Donation" class="btn btn-light">Donate by contact</a></div></div></section>
+
+    <section class="section" id="contact"><div class="container"><div class="section-heading"><p class="eyebrow">Contact</p><h2>Contact us</h2></div><form class="contact-form stack-form" data-ajax="true" action="" method="POST"><input type="text" name="name" placeholder="Your name" required /><input type="email" name="email" placeholder="Your email" required /><textarea name="message" rows="5" placeholder="Your message" required></textarea><button class="btn btn-primary" type="submit">Send Message</button><p class="form-success small-note" hidden></p><p class="form-error small-note" hidden></p></form></div></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="brand footer-brand-link">
+          <img src="PUCO-LOGO.png" alt="COPKU logo" />
+          <div class="brand-text">
+            <span class="brand-name">COPKU</span>
+            <span class="brand-tag">Chamber Orchestra of Peking Unnamed</span>
+          </div>
+        </a>
+        <p>A chamber orchestra platform for concerts, musical learning, and open artistic participation.</p>
+      </div>
+      <div><h4>Explore</h4><ul><li><a href="/events/">Events</a></li><li><a href="/learn/">Learn</a></li><li><a href="/about/">About</a></li><li><a href="/opportunities/">Join</a></li><li><a href="/login/">Login</a></li></ul></div>
+      <div><h4>Connect</h4><ul><li><a href="/#contact">Contact</a></li><li><a href="mailto:admin@pkuco.org">admin@pkuco.org</a></li><li><a href="/#donate">Donate</a></li><li><a href="/shop/">Shop</a></li></ul></div>
+    </div>
+    <div class="container footer-bottom"><p>© 2026 COPKU. All rights reserved.</p><p>Website design: Hestaphin</p></div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="/config.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
